@@ -21,10 +21,23 @@ AI 애플리케이션이 바뀌어도 기대한 동작이 유지되는지 검증
 - 저장소: [42-195KM-backend](https://github.com/haeinChoe/42-195KM-backend)
 
 ## 기술
-Java · Spring Boot · Spring Batch · JPA · PostgreSQL · AWS (ECS, SQS, Step Functions, S3, RDS) · Terraform · GitHub Actions · Docker
+
+<p><img src="https://skillicons.dev/icons?i=java,spring,postgres,aws,terraform,githubactions,docker" alt="Java, Spring, PostgreSQL, AWS, Terraform, GitHub Actions, Docker"></p>
+
+| 분야 | 기술 |
+|---|---|
+| Backend | <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/Spring%20Batch-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Batch"> <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="JPA"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> |
+| AWS | <img src="https://img.shields.io/badge/AWS-ECS-FF9900?style=flat-square" alt="AWS ECS"> <img src="https://img.shields.io/badge/AWS-SQS-FF9900?style=flat-square" alt="AWS SQS"> <img src="https://img.shields.io/badge/AWS-Step%20Functions-FF9900?style=flat-square" alt="AWS Step Functions"> <img src="https://img.shields.io/badge/AWS-S3-FF9900?style=flat-square" alt="AWS S3"> <img src="https://img.shields.io/badge/AWS-RDS-FF9900?style=flat-square" alt="AWS RDS"> |
+| Infra·CI/CD | <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> |
 
 ## 자격증
-- AWS Certified Developer – Associate
-- AWS Certified Solutions Architect – Associate
+
+<p>
+  <a href="https://www.credly.com/badges/3e56e02f-7072-4584-80e7-93a249564965/public_url"><img src="https://images.credly.com/size/110x110/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="90" alt="AWS Certified Developer – Associate"></a>
+  <a href="https://www.credly.com/badges/b4c5dbcc-caa7-4d5c-a36e-e2103aeaa489/public_url"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="90" alt="AWS Certified Solutions Architect – Associate"></a>
+</p>
+
+- [AWS Certified Developer – Associate](https://www.credly.com/badges/3e56e02f-7072-4584-80e7-93a249564965/public_url)
+- [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/b4c5dbcc-caa7-4d5c-a36e-e2103aeaa489/public_url)
 - SQLD
 - 정보처리기사
