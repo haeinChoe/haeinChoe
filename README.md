@@ -24,4 +24,7 @@ AI 애플리케이션이 바뀌어도 기대한 동작이 유지되는지 검증
 Java · Spring Boot · Spring Batch · JPA · PostgreSQL · AWS (ECS, SQS, Step Functions, S3, RDS) · Terraform · GitHub Actions · Docker
 
 ## 자격증
-AWS Certified Developer – Associate · AWS Certified Solutions Architect – Associate · SQLD · 정보처리기사
+- AWS Certified Developer – Associate
+- AWS Certified Solutions Architect – Associate
+- SQLD
+- 정보처리기사
